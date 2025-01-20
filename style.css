@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+:root {
+  --main-text: #F9FAF8 ;
+  --secondary-text: #E5E7EB;
+  --background-color: #1F2937;
+  --button-color: #3882F6;
+}
+
+header {
+  background-color: var(--background-color);
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.logo {
+  font-size: 24px;
+  color: var(--main-text);
+  margin: 1rem;
+}
+
+header span {
+  color: var(--button-color);
+}
+
+nav li  {
+  display: inline-block;
+  justify-content: space-evenly;
+  padding: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--main-text);
+  justify-content: space-between;
+  display: flex;
+  padding: 1rem;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: var(--button-color);
+}
+
+.home {
+  background-color: var(--background-color);
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-evenly;
+  color: var(--main-text);
+  height: 90vh;
+  width: 100vw;
+
+}
+
+.home-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 20rem;
+  width: 30rem;
+  margin: 1rem;
+  padding: 1rem;
+}
+
+.home-content h3 {
+  font-size: 36px;
+  font-weight: 600;
+  padding-bottom: 1rem;
+}
+
+.home-parag {
+  font-size: 18px;
+  padding-bottom: 1rem;
+}
+
+.btn {
+  display: inline-flex; /* Use flexbox for better alignment */
+  justify-content: center; /* Center content horizontally */
+  align-items: center; /* Center content vertically */
+  font-size: 18px;
+  height: 2rem;
+  width: 8rem;
+  border-radius: 8px;
+  color: var(--main-text);
+  text-decoration: none;
+  border: 2px solid var(--button-color);
+  background-color: var(--button-color);
+  padding: 10px 20px; 
+  margin-top: 1rem; 
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--secondary-text);
+  color: var(--background-color);
+  box-shadow: 0px 0px 6px 6px var(--button-color);
+}
+
+.btn:active {
+  box-shadow: none;
+}
+
+.home-img img {
+  width: 30rem;
+  height: 25rem;
+  border-radius: 10px;
+  box-shadow: 0px 7px 46px 6px var(--secondary-text);
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  width: 100vw;
+  color: #1F2937;
+  align-items: center;
+  padding: 1rem;
+
+}
+.about-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 10rem;
+  width: 30rem;
+  font-size: 17px;
+
+}
+
+
+.recipes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1rem;
+}
+
+.recipe {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+  height: 15rem;
+  width: 13rem;
+}
+
+.recipe-content {
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+
+
+.recipe img {
+  width: 9rem;
+  height: 9rem;
+  border-radius: 10px;
+
+}
+
+.quote-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30rem;
+  font-size: 34px;
+  padding: 2rem;
+  color: var(--background-color);
+  background-color: #E5E7EB;
+}
+
+.call-to-action {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 25rem;
+  padding: 2rem
+}
+
+.call-content {
+  display: flex;
+  flex-direction: space-between;
+  height: 4rem;
+  width: 55rem;
+  padding: 3rem;
+  font-size: 17px;
+  background-color: var(--button-color);
+}
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--main-text); /* Fallback color */
+}
+
+.sign-up-btn { 
+  display: inline-flex; /* Use flexbox for better alignment */
+  justify-content: center; /* Center content horizontally */
+  align-items: center; /* Center content vertically */
+  font-size: 18px;
+  height: 2rem;
+  width: 8rem;
+  border-radius: 8px;
+  color: var(--button-color);
+  text-decoration: none;
+  background-color: var(--main-text);
+  border: 2px solid var(--background-color);
+  cursor: pointer;
+  margin-left: 20px;
+  margin-bottom: 25px;
+}
+
+.sign-up-btn:hover {
+  background-color: var(--background-color);
+  color: var(--main-text);
+  box-shadow: 0px 0px 6px 6px var(--button-color);
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 5rem;
+  padding: 1rem;
+  color: var(--main-text); ;
+  background-color: var(--background-color);
+}
