@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Roboto", sans-serif;
 }
@@ -51,6 +55,12 @@ nav a:hover {
   color: var(--button-color);
 }
 
+nav a:focus-visible {
+  outline: 2px solid var(--button-color);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
 .home {
   background-color: var(--background-color);
   display: flex;
@@ -88,6 +98,8 @@ nav a:hover {
   display: inline-flex; /* Use flexbox for better alignment */
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
+  font-family: inherit;
+  font-weight: bold;
   font-size: 18px;
   height: 2rem;
   width: 8rem;
@@ -96,9 +108,14 @@ nav a:hover {
   text-decoration: none;
   border: 2px solid var(--button-color);
   background-color: var(--button-color);
-  padding: 10px 20px; 
-  margin-top: 1rem; 
+  padding: 10px 20px;
+  margin-top: 1rem;
   cursor: pointer;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--main-text);
+  outline-offset: 2px;
 }
 
 .btn:hover {
@@ -208,10 +225,12 @@ nav a:hover {
   color: var(--main-text); /* Fallback color */
 }
 
-.sign-up-btn { 
+.sign-up-btn {
   display: inline-flex; /* Use flexbox for better alignment */
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
+  font-family: inherit;
+  font-weight: bold;
   font-size: 18px;
   height: 2rem;
   width: 8rem;
@@ -223,6 +242,11 @@ nav a:hover {
   cursor: pointer;
   margin-left: 20px;
   margin-bottom: 25px;
+}
+
+.sign-up-btn:focus-visible {
+  outline: 2px solid var(--main-text);
+  outline-offset: 2px;
 }
 
 .sign-up-btn:hover {
