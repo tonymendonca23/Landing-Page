@@ -1,0 +1,3 @@
+## 2024-05-23 - [Semantic HTML for Interactive Elements]
+**Learning:** Replaced `div` buttons with `<button>` elements to improve keyboard accessibility and semantic meaning.
+**Action:** Always verify that interactive elements use semantic HTML tags (`<button>`, `<a>`) to ensure native keyboard support and screen reader accessibility. When converting, ensure `font-family` and other reset styles are applied.
