@@ -88,6 +88,8 @@ nav a:hover {
   display: inline-flex; /* Use flexbox for better alignment */
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
+  font-family: inherit; /* Reset font family */
+  font-weight: 700; /* Match h4 bold weight */
   font-size: 18px;
   height: 2rem;
   width: 8rem;
@@ -212,6 +214,8 @@ nav a:hover {
   display: inline-flex; /* Use flexbox for better alignment */
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
+  font-family: inherit; /* Reset font family */
+  font-weight: 700; /* Match h4 bold weight */
   font-size: 18px;
   height: 2rem;
   width: 8rem;
