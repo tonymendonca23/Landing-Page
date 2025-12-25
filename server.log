@@ -1,0 +1,7 @@
+127.0.0.1 - - [25/Dec/2025 15:36:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2025 15:36:06] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2025 15:36:06] "GET /assets/home_img.png HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2025 15:36:06] "GET /assets/Cassava-eggball.webp HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2025 15:36:06] "GET /assets/Fried-Rice.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2025 15:36:06] "GET /assets/roti_curry.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2025 15:36:06] "GET /assets/Guyanese-Cook-up-500x500.webp HTTP/1.1" 200 -

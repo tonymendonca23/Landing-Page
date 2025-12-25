@@ -1,0 +1,3 @@
+## 2024-05-23 - [Semantic Buttons]
+**Learning:** Legacy button components were implemented as `div`s with nested `h4`s. When refactoring to `<button>` elements, we must explicitly set `font-weight: 700` and `font-family: inherit` because user agent stylesheets override these for buttons, unlike `div`s which inherit or use the nested `h4` styles.
+**Action:** When converting non-semantic buttons, always check for nested heading elements and migrate their font properties to the new button class.
