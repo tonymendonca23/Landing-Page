@@ -1,0 +1,3 @@
+## 2024-05-23 - Semantic Button Refactoring
+**Learning:** Legacy projects often use `div` elements with nested headings (e.g., `<h4>`) for buttons. Refactoring to semantic `<button>` tags requires explicitly resetting `font-family` to `inherit` and `font-weight` to `700` (or the original heading weight) to maintain visual consistency while gaining native keyboard accessibility.
+**Action:** When converting `div` "buttons", always inspect computed styles for font properties and apply `font-family: inherit` and explicit weights in the CSS update. Add `:focus-visible` styles to ensure the new keyboard accessibility is visually apparent.
