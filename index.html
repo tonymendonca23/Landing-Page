@@ -39,7 +39,18 @@
         </div>
       </div>
       <div class="home-img">
-        <img src="./assets/home_img.png" alt="home-img" />
+        <!--
+          Optimization: Converted to WebP for smaller size (810KB -> 92KB).
+          Added explicit width/height to prevent CLS.
+          Added fetchpriority="high" as this is the LCP element.
+        -->
+        <img
+          src="./assets/home_img.webp"
+          alt="home-img"
+          width="598"
+          height="598"
+          fetchpriority="high"
+        />
       </div>
     </div>
 
@@ -57,28 +68,70 @@
 
       <div class="recipes">
         <div class="recipe">
-          <img src="./assets/Cassava-eggball.webp" alt="Cassava-eggball" />
+          <!--
+            Optimization: Added explicit width/height to prevent CLS.
+            Added loading="lazy" for below-the-fold images.
+          -->
+          <img
+            src="./assets/Cassava-eggball.webp"
+            alt="Cassava-eggball"
+            width="500"
+            height="500"
+            loading="lazy"
+          />
           <div class="recipe-content">
             <p>Cassava-eggball.</p>
           </div>
         </div>
 
         <div class="recipe">
-          <img src="./assets/Fried-Rice.jpg" alt="Fried-Rice" />
+          <!--
+            Optimization: Converted to WebP (72KB -> 51KB).
+            Added explicit width/height to prevent CLS.
+            Added loading="lazy".
+          -->
+          <img
+            src="./assets/Fried-Rice.webp"
+            alt="Fried-Rice"
+            width="899"
+            height="600"
+            loading="lazy"
+          />
           <div class="recipe-content">
             <p>Fried-rice.</p>
           </div>
         </div>
 
         <div class="recipe">
-          <img src="./assets/Guyanese-Cook-up-500x500.webp" alt="recipe3" />
+          <!--
+            Optimization: Added explicit width/height to prevent CLS.
+            Added loading="lazy".
+          -->
+          <img
+            src="./assets/Guyanese-Cook-up-500x500.webp"
+            alt="recipe3"
+            width="500"
+            height="500"
+            loading="lazy"
+          />
           <div class="recipe-content">
             <p>Guyanese Cook-up.</p>
           </div>
         </div>
 
         <div class="recipe">
-          <img src="./assets/roti_curry.jpg" alt="recipe4" />
+          <!--
+            Optimization: Converted to WebP (142KB -> 133KB).
+            Added explicit width/height to prevent CLS.
+            Added loading="lazy".
+          -->
+          <img
+            src="./assets/roti_curry.webp"
+            alt="recipe4"
+            width="1536"
+            height="1097"
+            loading="lazy"
+          />
           <div class="recipe-content">
             <p>Roti And Curry chicken.</p>
           </div>
@@ -100,7 +153,7 @@
           <h3>Call to action! It's time!</h3>
           <p>Sign up to our website and get the best food recipes delivered to your inbox.</p>
         </div>
-        
+
         <div class="sign-up-btn">
           <h4>Sign up</h4>
         </div>
@@ -110,6 +163,6 @@
     <footer>
       <p>Copyright &copy; 2023 Cooking Recipes</p>
     </footer>
-    
+
   </body>
 </html>
