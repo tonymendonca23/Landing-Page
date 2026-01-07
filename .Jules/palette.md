@@ -1,0 +1,3 @@
+## 2024-05-23 - Semantic Button Refactoring
+**Learning:** Legacy button implementations using `<div>` often nest heading tags (`<h4>`, etc.) and rely on implicit inheritance. Refactoring to semantic `<button>` elements requires not just tag replacement but explicit CSS overrides for User Agent defaults (`border`, `background`, `font-family`, `padding`) and compensating for removed inner tags by applying `font-weight` directly to the button class.
+**Action:** When flattening nested structure in semantic refactors, inspect computed styles of the original inner elements and apply those properties (specifically `font-weight` and `font-family`) to the new container element.
