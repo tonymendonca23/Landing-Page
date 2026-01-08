@@ -1,0 +1,3 @@
+## 2024-05-23 - Semantic Button Refactoring Requires Explicit Resets
+**Learning:** Refactoring legacy "div buttons" (which often nest heading elements) to semantic `<button>` tags necessitates explicit CSS resets for properties like `font-family` (to inherit) and `font-weight` (to match the removed heading's appearance), as user-agent styles for buttons do not inherit these by default.
+**Action:** When converting non-semantic interactive elements, always explicitly set `font-family: inherit` and verify `font-weight`/`font-size` to prevent visual regressions, while ensuring `outline` styles are added for keyboard accessibility.
