@@ -1,0 +1,3 @@
+## 2024-05-22 - [Image Format Mislabeling & Optimization]
+**Learning:** Found an image (`roti_curry.jpg`) that was actually a WebP file (1.5MB) but had a `.jpg` extension. This suggests assets might be manually renamed without conversion, leading to confusion and missed optimization opportunities. Also confirmed that simple format conversion (PNG -> WebP) and resizing can yield massive savings (e.g., 791KB -> 106KB) without visual degradation.
+**Action:** When auditing assets in this codebase, always verify the *actual* file format and dimensions using tools like `Pillow` rather than trusting the filename extension. Implement content-based checks before optimization.
