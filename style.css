@@ -99,6 +99,8 @@ nav a:hover {
   padding: 10px 20px; 
   margin-top: 1rem; 
   cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
 }
 
 .btn:hover {
@@ -223,6 +225,8 @@ nav a:hover {
   cursor: pointer;
   margin-left: 20px;
   margin-bottom: 25px;
+  font-family: inherit;
+  font-weight: 700;
 }
 
 .sign-up-btn:hover {
