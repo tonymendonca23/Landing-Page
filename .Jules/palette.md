@@ -1,0 +1,3 @@
+## 2024-05-22 - Semantic Button Refactoring
+**Learning:** Legacy button components often nest heading elements (e.g., `<h4>`) inside divs. When flattening this structure to semantic `<button>` tags, explicit `font-weight` styling (e.g., `700`) and `font-family: inherit` must be applied to match the removed heading's appearance because buttons do not inherit font properties by default and headings carry their own bold styling.
+**Action:** When converting non-semantic wrappers to buttons, always inspect the child elements for typography styles and explicitly re-apply them to the new button class.
