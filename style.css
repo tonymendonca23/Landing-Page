@@ -34,7 +34,6 @@ header span {
 
 nav li  {
   display: inline-block;
-  justify-content: space-evenly;
   padding: 1rem;
 }
 
@@ -50,6 +49,21 @@ nav a {
 nav a:hover {
   color: var(--button-color);
 }
+
+/* Accessibility: Focus styles */
+nav a:focus-visible,
+.btn:focus-visible,
+.sign-up-btn:focus-visible {
+  outline: 3px solid var(--button-color);
+  outline-offset: 2px;
+}
+
+/* Ensure good contrast for focus ring on dark backgrounds */
+.home .btn:focus-visible,
+.call-content .sign-up-btn:focus-visible {
+   outline-color: var(--main-text);
+}
+
 
 .home {
   background-color: var(--background-color);
@@ -96,9 +110,12 @@ nav a:hover {
   text-decoration: none;
   border: 2px solid var(--button-color);
   background-color: var(--button-color);
-  padding: 10px 20px; 
-  margin-top: 1rem; 
+  padding: 10px 20px;
+  margin-top: 1rem;
   cursor: pointer;
+  /* Reset button styles */
+  font-family: inherit;
+  font-weight: 700; /* Match removed h4 */
 }
 
 .btn:hover {
@@ -208,7 +225,7 @@ nav a:hover {
   color: var(--main-text); /* Fallback color */
 }
 
-.sign-up-btn { 
+.sign-up-btn {
   display: inline-flex; /* Use flexbox for better alignment */
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
@@ -223,6 +240,9 @@ nav a:hover {
   cursor: pointer;
   margin-left: 20px;
   margin-bottom: 25px;
+  /* Reset button styles */
+  font-family: inherit;
+  font-weight: 700; /* Match removed h4 */
 }
 
 .sign-up-btn:hover {
