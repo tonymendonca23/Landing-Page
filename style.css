@@ -116,6 +116,7 @@ nav a:hover {
   height: 25rem;
   border-radius: 10px;
   box-shadow: 0px 7px 46px 6px var(--secondary-text);
+  object-fit: cover;
 }
 
 .about {
