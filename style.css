@@ -96,8 +96,8 @@ nav a:hover {
   text-decoration: none;
   border: 2px solid var(--button-color);
   background-color: var(--button-color);
-  padding: 10px 20px; 
-  margin-top: 1rem; 
+  padding: 10px 20px;
+  margin-top: 1rem;
   cursor: pointer;
 }
 
@@ -112,6 +112,7 @@ nav a:hover {
 }
 
 .home-img img {
+  object-fit: cover;
   width: 30rem;
   height: 25rem;
   border-radius: 10px;
@@ -166,6 +167,7 @@ nav a:hover {
 
 
 .recipe img {
+  object-fit: cover;
   width: 9rem;
   height: 9rem;
   border-radius: 10px;
@@ -208,7 +210,7 @@ nav a:hover {
   color: var(--main-text); /* Fallback color */
 }
 
-.sign-up-btn { 
+.sign-up-btn {
   display: inline-flex; /* Use flexbox for better alignment */
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
