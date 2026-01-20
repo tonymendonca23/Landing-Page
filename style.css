@@ -96,9 +96,16 @@ nav a:hover {
   text-decoration: none;
   border: 2px solid var(--button-color);
   background-color: var(--button-color);
-  padding: 10px 20px; 
-  margin-top: 1rem; 
+  padding: 10px 20px;
+  margin-top: 1rem;
   cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--main-text);
+  outline-offset: 2px;
 }
 
 .btn:hover {
@@ -193,7 +200,8 @@ nav a:hover {
 
 .call-content {
   display: flex;
-  flex-direction: space-between;
+  justify-content: space-between;
+  align-items: center;
   height: 4rem;
   width: 55rem;
   padding: 3rem;
@@ -208,7 +216,7 @@ nav a:hover {
   color: var(--main-text); /* Fallback color */
 }
 
-.sign-up-btn { 
+.sign-up-btn {
   display: inline-flex; /* Use flexbox for better alignment */
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
@@ -222,7 +230,13 @@ nav a:hover {
   border: 2px solid var(--background-color);
   cursor: pointer;
   margin-left: 20px;
-  margin-bottom: 25px;
+  font-family: inherit;
+  font-weight: 700;
+}
+
+.sign-up-btn:focus-visible {
+  outline: 3px solid var(--main-text);
+  outline-offset: 2px;
 }
 
 .sign-up-btn:hover {
