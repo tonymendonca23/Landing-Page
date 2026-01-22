@@ -1,0 +1,3 @@
+## 2024-05-22 - Semantic Buttons and Focus States
+**Learning:** Legacy projects often use nested headings inside divs to simulate buttons. When refactoring to semantic `<button>` elements, we must reset browser-default styles (border, background, font) and specifically ensure `font-weight` and `font-family` are explicitly set, as they are not inherited by default. Additionally, adding `:focus-visible` is critical for keyboard users who might otherwise have no visual indication of focus after the element becomes interactive.
+**Action:** When converting div-buttons to real buttons, always check computed styles for font properties and add `outline` styles for `:focus-visible` to ensure accessibility without breaking the design.
