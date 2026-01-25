@@ -89,6 +89,8 @@ nav a:hover {
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
   font-size: 18px;
+  font-weight: 700;
+  font-family: inherit;
   height: 2rem;
   width: 8rem;
   border-radius: 8px;
@@ -213,6 +215,8 @@ nav a:hover {
   justify-content: center; /* Center content horizontally */
   align-items: center; /* Center content vertically */
   font-size: 18px;
+  font-weight: 700;
+  font-family: inherit;
   height: 2rem;
   width: 8rem;
   border-radius: 8px;
