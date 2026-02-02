@@ -1,0 +1,3 @@
+## 2024-10-25 - Legacy Div-Button Pattern
+**Learning:** Found interactive elements implemented as `div` wrappers containing `h4` tags. This pattern strips semantic meaning and prevents keyboard accessibility (no focus).
+**Action:** Replace with `<button>`, but ensure to explicitly re-apply typography styles (font-weight, font-family) to the button itself, as it no longer inherits from the removed `h4`.
